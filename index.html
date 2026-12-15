@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recursos educativos abiertos sobre salud materno-infantil en español.">
+  <title>Recursos de Salud Materno-Infantil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav aria-label="Navegación principal"><a href="#temas">Temas</a><a href="#acerca">Acerca del proyecto</a><a href="#fuentes">Fuentes</a></nav>
+    <p class="eyebrow">Biblioteca educativa abierta</p>
+    <h1>Salud materno-infantil, explicada con claridad</h1>
+    <p>Materiales breves para familias, estudiantes y personas que acompañan el cuidado de niñas y niños.</p>
+    <a class="button" href="#temas">Explorar recursos</a>
+  </header>
+
+  <main>
+    <section id="temas" class="section">
+      <h2>Temas educativos</h2>
+      <p class="muted">Selecciona un tema para encontrar una explicación inicial y consultar las fuentes.</p>
+      <label for="filter">Filtrar recursos</label>
+      <input id="filter" type="search" placeholder="Ej. lactancia, miel, sueño…" autocomplete="off">
+      <div class="cards" id="cards">
+        <article class="card" data-keywords="lactancia leche materna alimentación">
+          <span class="tag">Alimentación</span><h3>Lactancia materna</h3>
+          <p>La OMS y UNICEF recomiendan lactancia materna exclusiva durante los primeros seis meses. Después se incorporan alimentos complementarios adecuados y seguros, manteniendo la lactancia hasta los dos años o más.</p>
+          <a href="https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding" target="_blank" rel="noopener">Consultar OMS</a>
+        </article>
+        <article class="card" data-keywords="alimentación complementaria comidas seis meses">
+          <span class="tag">Alimentación</span><h3>Alimentación complementaria</h3>
+          <p>Alrededor de los seis meses se necesitan alimentos complementarios además de la leche materna. Deben ser seguros, variados, adecuados a la edad y ofrecidos respetando las señales de hambre y saciedad.</p>
+          <a href="https://www.who.int/health-topics/complementary-feeding" target="_blank" rel="noopener">Consultar OMS</a>
+        </article>
+        <article class="card" data-keywords="miel botulismo bebé menores doce meses">
+          <span class="tag">Prevención</span><h3>Miel y botulismo infantil</h3>
+          <p>No se debe ofrecer miel a menores de 12 meses. Puede contener esporas de <em>Clostridium botulinum</em>, que pueden producir una enfermedad grave en los bebés. Evita también agregar miel a alimentos o chupetes.</p>
+          <p class="small">Si un bebé presenta debilidad, dificultad para alimentarse, llanto débil o dificultad respiratoria, busca atención médica inmediata.</p>
+          <a href="https://www.cdc.gov/botulism/prevention/index.html" target="_blank" rel="noopener">Consultar CDC</a>
+        </article>
+        <article class="card" data-keywords="sueño seguro dormir bebé cuna">
+          <span class="tag">Cuidado del recién nacido</span><h3>Sueño seguro</h3>
+          <p>Para recomendaciones de sueño seguro, consulta las guías pediátricas vigentes de tu país y fuentes profesionales reconocidas. Evita convertir esta ficha general en una indicación individual: las necesidades pueden variar según la salud y edad del bebé.</p>
+          <a href="https://www.healthychildren.org/" target="_blank" rel="noopener">Consultar HealthyChildren</a>
+        </article>
+        <article class="card" data-keywords="vacunas vacunación esquema MINSAL">
+          <span class="tag">Prevención</span><h3>Vacunación infantil</h3>
+          <p>Las vacunas protegen contra enfermedades prevenibles. Revisa el esquema oficial vigente del MINSAL y lleva el carné de vacunación a los controles. No uses calendarios antiguos sin confirmar su actualización.</p>
+          <a href="https://www.salud.gob.sv/" target="_blank" rel="noopener">Consultar MINSAL</a>
+        </article>
+        <article class="card" data-keywords="signos alarma emergencia atención">
+          <span class="tag">Atención oportuna</span><h3>Cuándo buscar atención</h3>
+          <p>Ante dificultad para respirar, coloración azulada, convulsiones, pérdida de conciencia o dificultad marcada para despertar al bebé, busca atención de emergencia. Ante cualquier empeoramiento o preocupación, contacta oportunamente a un servicio de salud.</p>
+          <p class="small">Esta lista no es exhaustiva ni reemplaza una valoración clínica.</p>
+        </article>
+      </div>
+      <p id="empty" class="muted" hidden>No se encontraron recursos con ese término.</p>
+    </section>
+
+    <section id="acerca" class="section band">
+      <h2>Acerca del proyecto</h2>
+      <p>Este repositorio busca convertir información confiable en materiales comprensibles y fáciles de compartir. Es un proyecto abierto: las personas pueden proponer correcciones, traducciones y nuevos temas, siempre citando fuentes verificables.</p>
+      <p><strong>Importante:</strong> no es un servicio de consulta médica ni representa oficialmente a una institución de salud.</p>
+    </section>
+
+    <section id="fuentes" class="section">
+      <h2>Fuentes y actualización</h2>
+      <p>Las fichas deben apoyarse en fuentes oficiales, indicar fecha de revisión y ajustarse a las normas nacionales vigentes. Consulta el registro completo en <a href="docs/FUENTES.md">docs/FUENTES.md</a>.</p>
+    </section>
+  </main>
+  <footer><p>Proyecto comunitario de código abierto · Licencia MIT · <a href="CONTRIBUTING.md">Cómo contribuir</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
